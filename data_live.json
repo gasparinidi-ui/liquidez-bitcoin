@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:37:18.982010+00:00",
+  "updated_at": "2026-12-04T18:58:16.057275+00:00",
   "metrics": {
     "fed_balance_sheet": {
       "value": 6.738,
@@ -47,7 +47,7 @@
       "as_of": "2017-02-01"
     },
     "m2_global_g4": {
-      "value": 29.514,
+      "value": 29.531,
       "change_pct": null,
       "as_of": "2026-10-01"
     },
@@ -57,9 +57,9 @@
       "as_of": "2026-11-01"
     },
     "sofr_rate": {
-      "value": 3.99,
-      "change_pct": -0.746,
-      "as_of": "2026-12-02"
+      "value": 3.93,
+      "change_pct": -1.504,
+      "as_of": "2026-12-03"
     },
     "ust10y": {
       "value": 5.07,
@@ -73,8 +73,8 @@
     },
     "hy_credit_spread": {
       "value": 3.48,
-      "change_pct": -0.855,
-      "as_of": "2026-12-02"
+      "change_pct": 0.0,
+      "as_of": "2026-12-03"
     },
     "real_yield_10y": {
       "value": 2.91,
@@ -82,8 +82,8 @@
       "as_of": "2026-12-02"
     },
     "dxy_index": {
-      "value": 105.22599792480469,
-      "change_pct": 0.177,
+      "value": 104.90299987792969,
+      "change_pct": -0.13,
       "as_of": "2026-12-04"
     },
     "fed_swap_lines": {
@@ -92,34 +92,34 @@
       "as_of": "2026-12-02"
     },
     "vix_index": {
-      "value": 21.229999542236328,
-      "change_pct": 15.005,
+      "value": 20.889999389648438,
+      "change_pct": 13.164,
       "as_of": "2026-12-04"
     },
     "move_index": {
-      "value": 92.72000122070312,
-      "change_pct": 3.679,
-      "as_of": "2026-12-03"
+      "value": 90.80490112304688,
+      "change_pct": -2.065,
+      "as_of": "2026-12-04"
     },
     "gold_price": {
-      "value": 3660.10009765625,
-      "change_pct": -2.938,
+      "value": 3785.5,
+      "change_pct": 0.387,
       "as_of": "2026-12-04"
     },
     "stablecoin_supply": {
-      "value": 279.93,
+      "value": 279.87,
       "change_pct": null,
       "as_of": "2026-12-04"
     },
     "btc_funding_rate": {
-      "value": 0.0045,
+      "value": 0.01,
       "change_pct": null,
-      "as_of": "2026-12-04 16:00"
+      "as_of": "2026-12-05 00:00"
     },
     "btc_open_interest": {
-      "value": 1.915,
+      "value": 1.844,
       "change_pct": null,
-      "as_of": "2026-12-04 09:37"
+      "as_of": "2026-12-04 18:58"
     },
     "fear_greed_index": {
       "value": 6,
