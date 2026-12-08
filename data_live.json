@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:51:24.934649+00:00",
+  "updated_at": "2026-12-08T13:05:12.551356+00:00",
   "metrics": {
     "fed_balance_sheet": {
       "value": 6.738,
@@ -47,7 +47,7 @@
       "as_of": "2017-02-01"
     },
     "m2_global_g4": {
-      "value": 29.543,
+      "value": 29.528,
       "change_pct": null,
       "as_of": "2026-10-01"
     },
@@ -58,8 +58,8 @@
     },
     "sofr_rate": {
       "value": 3.91,
-      "change_pct": -0.509,
-      "as_of": "2026-12-04"
+      "change_pct": 0.0,
+      "as_of": "2026-12-07"
     },
     "ust10y": {
       "value": 5.01,
@@ -82,9 +82,9 @@
       "as_of": "2026-12-04"
     },
     "dxy_index": {
-      "value": 104.62899780273438,
-      "change_pct": -0.258,
-      "as_of": "2026-12-07"
+      "value": 104.8740005493164,
+      "change_pct": 0.224,
+      "as_of": "2026-12-08"
     },
     "fed_swap_lines": {
       "value": 118.0,
@@ -92,34 +92,34 @@
       "as_of": "2026-12-02"
     },
     "vix_index": {
-      "value": 23.260000228881836,
-      "change_pct": 7.337,
-      "as_of": "2026-12-07"
+      "value": 22.139999389648438,
+      "change_pct": -4.815,
+      "as_of": "2026-12-08"
     },
     "move_index": {
-      "value": 94.24729919433594,
-      "change_pct": 4.221,
+      "value": 94.25,
+      "change_pct": 4.224,
       "as_of": "2026-12-07"
     },
     "gold_price": {
-      "value": 3803.5,
-      "change_pct": 0.534,
-      "as_of": "2026-12-07"
+      "value": 3796.10009765625,
+      "change_pct": 0.299,
+      "as_of": "2026-12-08"
     },
     "stablecoin_supply": {
-      "value": 280.98,
+      "value": 281.65,
       "change_pct": null,
       "as_of": "2026-12-08"
     },
     "btc_funding_rate": {
-      "value": -0.0008,
+      "value": -0.0002,
       "change_pct": null,
-      "as_of": "2026-12-08 08:00"
+      "as_of": "2026-12-08 16:00"
     },
     "btc_open_interest": {
-      "value": 1.572,
+      "value": 1.544,
       "change_pct": null,
-      "as_of": "2026-12-08 01:51"
+      "as_of": "2026-12-08 13:05"
     },
     "fear_greed_index": {
       "value": 7,
