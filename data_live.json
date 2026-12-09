@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:05:12.551356+00:00",
+  "updated_at": "2026-12-09T00:03:20.966874+00:00",
   "metrics": {
     "fed_balance_sheet": {
       "value": 6.738,
@@ -7,9 +7,9 @@
       "as_of": "2026-12-02"
     },
     "ecb_balance_sheet": {
-      "value": 5.917,
-      "change_pct": -0.094,
-      "as_of": "2026-11-27"
+      "value": 5.892,
+      "change_pct": -0.436,
+      "as_of": "2026-12-04"
     },
     "boj_balance_sheet": {
       "value": 6.275,
@@ -17,9 +17,9 @@
       "as_of": "2026-11-01"
     },
     "reverse_repo": {
-      "value": 0.686,
-      "change_pct": 36.111,
-      "as_of": "2026-12-07"
+      "value": 0.481,
+      "change_pct": -29.883,
+      "as_of": "2026-12-08"
     },
     "tga_balance": {
       "value": 962.7,
@@ -32,7 +32,7 @@
       "as_of": "2026-12-02"
     },
     "gli_index": {
-      "value": 18.93,
+      "value": 18.905,
       "change_pct": null,
       "as_of": "2026-12-02"
     },
@@ -47,7 +47,7 @@
       "as_of": "2017-02-01"
     },
     "m2_global_g4": {
-      "value": 29.528,
+      "value": 29.525,
       "change_pct": null,
       "as_of": "2026-10-01"
     },
@@ -63,27 +63,27 @@
     },
     "ust10y": {
       "value": 5.01,
-      "change_pct": -1.378,
-      "as_of": "2026-12-04"
-    },
-    "yield_curve_2s10s": {
-      "value": 0.22,
       "change_pct": 0.0,
       "as_of": "2026-12-07"
     },
+    "yield_curve_2s10s": {
+      "value": 0.18,
+      "change_pct": -18.182,
+      "as_of": "2026-12-08"
+    },
     "hy_credit_spread": {
-      "value": 3.55,
-      "change_pct": 2.011,
-      "as_of": "2026-12-04"
+      "value": 3.63,
+      "change_pct": 2.254,
+      "as_of": "2026-12-07"
     },
     "real_yield_10y": {
-      "value": 2.9,
-      "change_pct": -1.695,
-      "as_of": "2026-12-04"
+      "value": 2.89,
+      "change_pct": -0.345,
+      "as_of": "2026-12-07"
     },
     "dxy_index": {
-      "value": 104.8740005493164,
-      "change_pct": 0.224,
+      "value": 104.75299835205078,
+      "change_pct": 0.108,
       "as_of": "2026-12-08"
     },
     "fed_swap_lines": {
@@ -92,39 +92,39 @@
       "as_of": "2026-12-02"
     },
     "vix_index": {
-      "value": 22.139999389648438,
-      "change_pct": -4.815,
+      "value": 21.829999923706055,
+      "change_pct": -6.148,
       "as_of": "2026-12-08"
     },
     "move_index": {
-      "value": 94.25,
-      "change_pct": 4.224,
-      "as_of": "2026-12-07"
+      "value": 93.51210021972656,
+      "change_pct": -0.783,
+      "as_of": "2026-12-08"
     },
     "gold_price": {
-      "value": 3796.10009765625,
-      "change_pct": 0.299,
+      "value": 3778.39990234375,
+      "change_pct": -0.169,
       "as_of": "2026-12-08"
     },
     "stablecoin_supply": {
-      "value": 281.65,
+      "value": 281.99,
       "change_pct": null,
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-09"
     },
     "btc_funding_rate": {
-      "value": -0.0002,
+      "value": -0.0007,
       "change_pct": null,
-      "as_of": "2026-12-08 16:00"
+      "as_of": "2026-12-09 08:00"
     },
     "btc_open_interest": {
-      "value": 1.544,
+      "value": 1.452,
       "change_pct": null,
-      "as_of": "2026-12-08 13:05"
+      "as_of": "2026-12-09 00:03"
     },
     "fear_greed_index": {
-      "value": 7,
-      "change_pct": 16.67,
-      "as_of": "2026-12-08"
+      "value": 5,
+      "change_pct": -28.57,
+      "as_of": "2026-12-09"
     }
   }
 }
