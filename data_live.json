@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:24:39.384683+00:00",
+  "updated_at": "2026-12-19T06:05:53.103170+00:00",
   "metrics": {
     "fed_balance_sheet": {
       "value": 6.75,
@@ -82,8 +82,8 @@
       "as_of": "2026-12-17"
     },
     "dxy_index": {
-      "value": 106.44100189208984,
-      "change_pct": 0.369,
+      "value": 106.29000091552734,
+      "change_pct": 0.226,
       "as_of": "2026-12-18"
     },
     "fed_swap_lines": {
@@ -97,29 +97,29 @@
       "as_of": "2026-12-18"
     },
     "move_index": {
-      "value": 87.04039764404297,
-      "change_pct": -0.91,
+      "value": 87.04000091552734,
+      "change_pct": -0.911,
       "as_of": "2026-12-18"
     },
     "gold_price": {
-      "value": 3675.10009765625,
-      "change_pct": -1.593,
+      "value": 3677.89990234375,
+      "change_pct": -1.518,
       "as_of": "2026-12-18"
     },
     "stablecoin_supply": {
-      "value": 280.66,
+      "value": 280.67,
       "change_pct": null,
       "as_of": "2026-12-19"
     },
     "btc_funding_rate": {
-      "value": 0.0054,
+      "value": 0.0041,
       "change_pct": null,
       "as_of": "2026-12-19 08:00"
     },
     "btc_open_interest": {
-      "value": 1.413,
+      "value": 1.48,
       "change_pct": null,
-      "as_of": "2026-12-19 00:24"
+      "as_of": "2026-12-19 06:05"
     },
     "fear_greed_index": {
       "value": 12,
