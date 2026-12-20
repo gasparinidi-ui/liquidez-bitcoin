@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:15:06.109601+00:00",
+  "updated_at": "2026-12-20T22:16:53.726532+00:00",
   "metrics": {
     "fed_balance_sheet": {
       "value": 6.75,
@@ -47,7 +47,7 @@
       "as_of": "2017-02-01"
     },
     "m2_global_g4": {
-      "value": 29.497,
+      "value": 29.49,
       "change_pct": null,
       "as_of": "2026-10-01"
     },
@@ -82,9 +82,9 @@
       "as_of": "2026-12-17"
     },
     "dxy_index": {
-      "value": 106.29000091552734,
-      "change_pct": 0.226,
-      "as_of": "2026-12-18"
+      "value": 106.44100189208984,
+      "change_pct": 0.142,
+      "as_of": "2026-12-20"
     },
     "fed_swap_lines": {
       "value": 114.0,
@@ -107,19 +107,19 @@
       "as_of": "2026-12-18"
     },
     "stablecoin_supply": {
-      "value": 281.05,
+      "value": 281.1,
       "change_pct": null,
       "as_of": "2026-12-20"
     },
     "btc_funding_rate": {
-      "value": 0.0049,
+      "value": 0.0039,
       "change_pct": null,
       "as_of": "2026-12-21 00:00"
     },
     "btc_open_interest": {
-      "value": 1.443,
+      "value": 1.415,
       "change_pct": null,
-      "as_of": "2026-12-20 18:15"
+      "as_of": "2026-12-20 22:16"
     },
     "fear_greed_index": {
       "value": 13,
