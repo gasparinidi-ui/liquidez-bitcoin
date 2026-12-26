@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:51:14.663814+00:00",
+  "updated_at": "2026-12-26T18:00:45.822068+00:00",
   "metrics": {
     "fed_balance_sheet": {
       "value": 6.75,
@@ -107,19 +107,19 @@
       "as_of": "2026-12-24"
     },
     "stablecoin_supply": {
-      "value": 281.07,
+      "value": 281.04,
       "change_pct": null,
       "as_of": "2026-12-26"
     },
     "btc_funding_rate": {
-      "value": 0.0002,
+      "value": 0.0004,
       "change_pct": null,
-      "as_of": "2026-12-26 16:00"
+      "as_of": "2026-12-27 00:00"
     },
     "btc_open_interest": {
-      "value": 1.717,
+      "value": 1.732,
       "change_pct": null,
-      "as_of": "2026-12-26 12:51"
+      "as_of": "2026-12-26 18:00"
     },
     "fear_greed_index": {
       "value": 15,
