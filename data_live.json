@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:58:35.315466+00:00",
+  "updated_at": "2026-12-28T18:54:48.629609+00:00",
   "metrics": {
     "fed_balance_sheet": {
       "value": 6.75,
@@ -57,9 +57,9 @@
       "as_of": "2026-11-01"
     },
     "sofr_rate": {
-      "value": 4.19,
-      "change_pct": 0.48,
-      "as_of": "2026-12-23"
+      "value": 4.22,
+      "change_pct": 0.716,
+      "as_of": "2026-12-24"
     },
     "ust10y": {
       "value": 5.02,
@@ -72,9 +72,9 @@
       "as_of": "2026-12-24"
     },
     "hy_credit_spread": {
-      "value": 3.55,
-      "change_pct": -0.838,
-      "as_of": "2026-12-23"
+      "value": 3.53,
+      "change_pct": -0.563,
+      "as_of": "2026-12-24"
     },
     "real_yield_10y": {
       "value": 2.86,
@@ -82,8 +82,8 @@
       "as_of": "2026-12-22"
     },
     "dxy_index": {
-      "value": 106.41699981689453,
-      "change_pct": 0.337,
+      "value": 106.46199798583984,
+      "change_pct": 0.379,
       "as_of": "2026-12-28"
     },
     "fed_swap_lines": {
@@ -92,34 +92,34 @@
       "as_of": "2026-12-16"
     },
     "vix_index": {
-      "value": 14.819999694824219,
-      "change_pct": -5.485,
-      "as_of": "2026-12-24"
+      "value": 15.6899995803833,
+      "change_pct": 5.87,
+      "as_of": "2026-12-28"
     },
     "move_index": {
-      "value": 82.7300033569336,
-      "change_pct": -2.728,
-      "as_of": "2026-12-24"
+      "value": 89.67440032958984,
+      "change_pct": 8.394,
+      "as_of": "2026-12-28"
     },
     "gold_price": {
-      "value": 3605.10009765625,
-      "change_pct": -1.141,
+      "value": 3600.0,
+      "change_pct": -1.281,
       "as_of": "2026-12-28"
     },
     "stablecoin_supply": {
-      "value": 280.62,
+      "value": 280.82,
       "change_pct": null,
       "as_of": "2026-12-28"
     },
     "btc_funding_rate": {
-      "value": 0.0036,
+      "value": 0.0065,
       "change_pct": null,
-      "as_of": "2026-12-28 08:00"
+      "as_of": "2026-12-29 00:00"
     },
     "btc_open_interest": {
-      "value": 1.663,
+      "value": 1.658,
       "change_pct": null,
-      "as_of": "2026-12-28 07:58"
+      "as_of": "2026-12-28 18:54"
     },
     "fear_greed_index": {
       "value": 13,
