@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:45:58.064796+00:00",
+  "updated_at": "2026-12-29T18:45:13.613093+00:00",
   "metrics": {
     "fed_balance_sheet": {
       "value": 6.758,
@@ -7,9 +7,9 @@
       "as_of": "2026-12-23"
     },
     "ecb_balance_sheet": {
-      "value": 5.906,
-      "change_pct": 0.123,
-      "as_of": "2026-12-18"
+      "value": 5.951,
+      "change_pct": 0.769,
+      "as_of": "2026-12-25"
     },
     "boj_balance_sheet": {
       "value": 6.275,
@@ -32,7 +32,7 @@
       "as_of": "2026-12-23"
     },
     "gli_index": {
-      "value": 18.939,
+      "value": 18.984,
       "change_pct": null,
       "as_of": "2026-12-23"
     },
@@ -47,7 +47,7 @@
       "as_of": "2017-02-01"
     },
     "m2_global_g4": {
-      "value": 29.542,
+      "value": 29.543,
       "change_pct": null,
       "as_of": "2026-11-01"
     },
@@ -58,8 +58,8 @@
     },
     "sofr_rate": {
       "value": 4.22,
-      "change_pct": 0.716,
-      "as_of": "2026-12-24"
+      "change_pct": null,
+      "as_of": "2026-12-28"
     },
     "ust10y": {
       "value": 5.04,
@@ -72,9 +72,9 @@
       "as_of": "2026-12-28"
     },
     "hy_credit_spread": {
-      "value": 3.53,
-      "change_pct": -0.563,
-      "as_of": "2026-12-24"
+      "value": 3.52,
+      "change_pct": -0.283,
+      "as_of": "2026-12-28"
     },
     "real_yield_10y": {
       "value": 2.87,
@@ -82,8 +82,8 @@
       "as_of": "2026-12-24"
     },
     "dxy_index": {
-      "value": 106.38700103759766,
-      "change_pct": -0.012,
+      "value": 106.79199981689453,
+      "change_pct": 0.368,
       "as_of": "2026-12-29"
     },
     "fed_swap_lines": {
@@ -92,34 +92,34 @@
       "as_of": "2026-12-23"
     },
     "vix_index": {
-      "value": 15.930000305175781,
-      "change_pct": 3.24,
+      "value": 15.890000343322754,
+      "change_pct": 2.981,
       "as_of": "2026-12-29"
     },
     "move_index": {
-      "value": 88.69000244140625,
-      "change_pct": 7.204,
-      "as_of": "2026-12-28"
+      "value": 89.11250305175781,
+      "change_pct": 0.476,
+      "as_of": "2026-12-29"
     },
     "gold_price": {
-      "value": 3602.5,
-      "change_pct": -0.017,
+      "value": 3561.300048828125,
+      "change_pct": -1.16,
       "as_of": "2026-12-29"
     },
     "stablecoin_supply": {
-      "value": 280.23,
+      "value": 280.54,
       "change_pct": null,
       "as_of": "2026-12-29"
     },
     "btc_funding_rate": {
-      "value": 0.0007,
+      "value": 0.0096,
       "change_pct": null,
-      "as_of": "2026-12-29 16:00"
+      "as_of": "2026-12-30 00:00"
     },
     "btc_open_interest": {
-      "value": 1.63,
+      "value": 1.631,
       "change_pct": null,
-      "as_of": "2026-12-29 10:45"
+      "as_of": "2026-12-29 18:45"
     },
     "fear_greed_index": {
       "value": 12,
